@@ -33,4 +33,4 @@ Un déploiement **modulaire, idempotent et entièrement non interactif** qui con
 | [Bash](https://github.com/auroreskowronski-rgb/Bash) | Exercices de scripting Bash réalisés à l'ETNA | Bash |
 
 ## 📚 En cours d'apprentissage
-Administration système, scripts Bash avancés, Docker.
+Administration système, scripts Bash avancés.
