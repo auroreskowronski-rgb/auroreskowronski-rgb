@@ -24,7 +24,7 @@ Un déploiement **modulaire, idempotent et entièrement non interactif** qui con
 |---|---|---|
 | [Breakout](https://github.com/auroreskowronski-rgb/breakout-pygame) | Casse-briques avec 3 niveaux, sons et sprites | Python, pygame |
 | [Quizify](https://github.com/auroreskowronski-rgb/quizify) | Quiz à thèmes avec interface graphique, minuteur et scores | Python, tkinter |
-| [Compose ton vote](https://github.com/auroreskowronski-rgb/compose-ton-vote) | Application de vote conteneurisée : 5 services, 3 réseaux, volume persistant, build multi-stage | Docker, Compose, Python, Node.js, Java |
+| [Compose ton vote](https://github.com/auroreskowronski-rgb/compose-ton-vote) | Application de vote conteneurisée : 5 services, 3 réseaux, volume persistant, build multi-stage | Docker |
 
 ## 🧪 Exercices
 | Dépôt | Description | Tech |
